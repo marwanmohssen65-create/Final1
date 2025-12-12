@@ -1,0 +1,33 @@
+button{
+    text-align: center;
+    border-color: rgb(221, 29, 38);
+    border-radius: 30px;
+    background-color: aquamarine;
+    color: rgb(14, 60, 145);
+    text-decoration: solid;
+    font-size: 19px;
+}
+div{
+    text-align: center;
+}
+body{
+    background-color: bisque;
+font-family: Arial, Helvetica, sans-serif;
+}
+h2{
+  text-align: center;
+  color: crimson;
+  font-size: 30px;
+}
+li{
+    text-align: left;
+    color: cornflowerblue;
+    font-size: 20px;
+}
+img{
+    width: 200px;
+    height: 200px;
+    border-radius: 30px;
+    border-color: black;
+    text-decoration: solid;
+}

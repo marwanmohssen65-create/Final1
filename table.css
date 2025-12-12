@@ -1,0 +1,49 @@
+h2{
+    text-align: center;
+     font-size: 50px;
+    color: aqua;
+     font-family: Arial, Helvetica, sans-serif;
+}
+span{
+    color: bisque;
+    font-size: 70px;
+}
+table{
+    text-align: center;
+    background-color: bisque;
+    border-color:aqua;
+    border-radius: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: solid;
+    width: 750px;
+    height: 700px;
+    
+}
+body{
+    font-size: 40px;
+    background-color: rgb(3, 90, 107);
+    justify-items: center;
+    color: rgb(2, 86, 58);
+    border-radius: 30px;
+}
+img{
+    text-align: center;
+    border-radius: 30px;
+    width: 100px;
+    height: 100px;
+}
+ol{
+    text-align: left;
+    color: black;
+}
+button{
+    border-radius: 30px;
+    background-color: transparent;
+    color: rgb(14, 60, 145);
+    text-decoration: solid;
+    font-size: 19px;
+    justify-content: left;
+}
+img{
+    justify-items: flex-start;
+}
